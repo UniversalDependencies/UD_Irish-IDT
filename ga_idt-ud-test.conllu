@@ -3952,7 +3952,7 @@
 28	mBaile	Baile	PROPN	Noun	Case=Gen|Definite=Def|Form=Ecl|Gender=Masc|Number=Sing	26	nmod	_	NamedEntity=Yes
 29	Átha	Átha	PROPN	Noun	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	28	nmod	_	NamedEntity=Yes
 30	an	an	DET	Art	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Art	31	det	_	NamedEntity=Yes
-31	Rí	rí	NOUN	Noun	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	29	nmod	_	NamedEntity=Yes
+31	Rí	rí	PROPN	Noun	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	29	nmod	_	NamedEntity=Yes
 32	agus	agus	CCONJ	Coord	_	33	cc	_	_
 33	dúirt	abair	VERB	VTI	Mood=Ind|Tense=Past	24	conj	_	_
 34	an	an	DET	Art	Definite=Def|Number=Sing|PronType=Art	35	det	_	_

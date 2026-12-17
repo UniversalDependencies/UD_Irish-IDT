@@ -20598,7 +20598,7 @@
 13	linn	linn	NOUN	Cmpd	Case=Nom|Definite=Def|Gender=Fem|Number=Sing|PrepForm=Cmpd	12	fixed	_	_
 14	Dhomhnach	Domhnach	PROPN	Noun	Case=Nom|Definite=Def|Form=Len|Gender=Masc|Number=Sing	6	obl	_	NamedEntity=Yes
 15	na	an	DET	Art	Case=Gen|Definite=Def|Gender=Fem|Number=Sing|PronType=Art	16	det	_	NamedEntity=Yes
-16	Reilige	reilig	NOUN	Noun	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	14	nmod	_	NamedEntity=Yes|SpaceAfter=No
+16	Reilige	reilig	PROPN	Noun	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	14	nmod	_	NamedEntity=Yes|SpaceAfter=No
 17	.	.	PUNCT	.	_	3	punct	_	_
 
 # sent_id = 1666
@@ -61833,7 +61833,7 @@
 21	do	do	ADP	Simp	_	22	case	_	_
 22	Choinbhinsiún	coinbhinsiún	PROPN	Noun	Definite=Def|Form=Len|Gender=Masc|Number=Sing	18	obl	_	NamedEntity=Yes
 23	na	an	DET	Art	Case=Gen|Definite=Def|Number=Plur|PronType=Art	24	det	_	NamedEntity=Yes
-24	Náisiún	náisiún	NOUN	Noun	Case=Gen|Definite=Def|Gender=Masc|NounType=Weak|Number=Plur	22	nmod	_	NamedEntity=Yes
+24	Náisiún	náisiún	PROPN	Noun	Case=Gen|Definite=Def|Gender=Masc|NounType=Weak|Number=Plur	22	nmod	_	NamedEntity=Yes
 25	Aontaithe	aontaithe	ADJ	Adj	VerbForm=Part	24	amod	_	NamedEntity=Yes
 26	ar	ar	ADP	Simp	_	27	case	_	_
 27	ghnóthú	gnóthú	NOUN	Noun	Case=Nom|Form=Len|Gender=Masc|Number=Sing	18	obl	_	_
